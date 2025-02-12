@@ -1,1 +1,1 @@
-This is a footer. It is the same on every page. Good for returning to home or whatever
+This is a footer. It is the same on every page. Good for returning to home, credits, or whatever really
