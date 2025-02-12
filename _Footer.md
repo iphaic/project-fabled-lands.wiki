@@ -1,1 +1,1 @@
-This is a footer
+This is a footer. It is the same on every page. Good for returning to home or whatever
