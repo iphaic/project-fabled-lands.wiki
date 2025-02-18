@@ -3,7 +3,7 @@ __NOTOC__
 Fabled Lands has 5 classes the player can choose from:
 
 == [https://github.com/iphaic/project-fabled-lands/wiki/Classes Warrior] ==
-[[Image:https://github.com/phaic/project-fabled-lands/images/warrior_axe.png|Warrior's Axe]]
+[[https://github.com/phaic/project-fabled-lands/images/warrior_axe.png]]
 === The Frontline Brute ===
 Wielding raw strength and unyielding durability, the Warrior stands at the front of the battlefield. Their powerful melee strikes are capable of inflicting bleed. Whether leaping into the fray with a mighty slam or entering a fury that boosts their damage with each critical strike, Warriors thrive on relentless aggression.
 
