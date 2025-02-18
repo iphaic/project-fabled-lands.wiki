@@ -1,3 +1,5 @@
+__NOTOC__
+
 Fabled Lands has 5 classes the player can choose from:
 
 == [https://github.com/iphaic/project-fabled-lands/wiki/Classes Warrior] ==
