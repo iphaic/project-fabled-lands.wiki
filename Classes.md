@@ -1,0 +1,22 @@
+Fabled Lands has 5 classes the player can choose from:
+
+## [Warrior](https://github.com/iphaic/project-fabled-lands/wiki/Classes) <img src="https://github.com/user-attachments/assets/8202bcda-1b6f-433f-930b-d8fd760ffab3" alt="warrior_axe" width="15">
+
+### The Frontline Brute
+Wielding raw strength and unyielding durability, the Warrior stands at the front of the battlefield. Their powerful melee strikes are capable of inflicting bleed. Whether leaping into the fray with a mighty slam or entering a fury that boosts their damage with each critical strike, Warriors thrive on relentless aggression
+
+## [Mage](https://github.com/iphaic/project-fabled-lands/wiki/Classes)
+### The Master of Elements
+Mages are formidable ranged spellcasters who channel the power of Pyronix, Cryoflux, Crystallin, and Astraeic elements. Their dynamic charge based playstyle lets them adapt to every combat situation, from incinerating foes with blazing firestorms to shattering enemy defenses with crystalline barrages
+
+## [Ranger](https://github.com/iphaic/project-fabled-lands/wiki/Classes)
+### The Agile Marksman
+Rangers blend speed, precision, and tactical mobility to dominate from a distance. From grappling bolts to reposition themselves on the battlefield, to trick shots that slow their descent and amplify damage output, Rangers specialize in mobility and high damage blows from afar
+
+## [Rogue](https://github.com/iphaic/project-fabled-lands/wiki/Classes)
+### The Sneaky Assassin
+Rogues are masters of stealth and precision, striking from the shadows with lethal backstabs. Their dagger can be used in up close combat or thrown at enemies from a distance. When backstabbing with a dagger, the extra damage converts into true damage that bypasses defenses. With an arsenal featuring toxic blades, explosive toxin bombs, and sneaky shadow steps, Rogues can swiftly reposition to exploit enemy vulnerabilities dealing massive burst damage
+
+## [Cleric](https://github.com/iphaic/project-fabled-lands/wiki/Classes)
+### The Divine Spellcaster
+Clerics wield sacred energies to both heal allies and smite their foes, serving an important role in any battle formation. Their extensive spell selection ranges from restorative healing bolts and protective blessings to potent holy smites and consecrations that can decimate opponents. Clerics can adapt to any situation utilizing their wide arsenal of spells
